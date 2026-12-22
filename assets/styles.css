@@ -7,7 +7,7 @@ a{color:var(--accent-dark)}
 header.site{background:var(--ink);color:#fff}
 header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:1.1rem}
-nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:.95rem}
+nav a{display:inline-block;color:#fff;text-decoration:none;margin-left:18px;padding:10px 0;font-size:.95rem}
 nav a:hover{text-decoration:underline}
 .notice{background:var(--notice);border-bottom:1px solid #f0dcbd;font-size:.95rem;color:#5a3d12}
 .notice .wrap{padding-top:8px;padding-bottom:8px}
@@ -20,15 +20,15 @@ h2{font-size:1.45rem;margin:22px 0 10px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
 .card h3{margin:0 0 6px;font-size:1.05rem}
 .card p{margin:0;color:var(--muted)}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;margin-top:14px}
-.btn:hover{background:var(--accent-dark)}
+.btn{display:inline-block;background:var(--accent-dark);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:8px;margin-top:14px}
+.btn:hover{background:#7a3908}
 .form-area{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;margin:10px 0 20px}
 .placeholder{border:2px dashed var(--accent);border-radius:10px;padding:22px;background:#fffaf3;text-align:center}
 .placeholder strong{display:block;font-size:1.05rem;margin-bottom:6px}
 .placeholder p{margin:4px 0;color:var(--muted)}
 ul.plain{padding-left:20px}
 footer.site{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 34px;font-size:.9rem;color:var(--muted)}
-footer.site a{margin-right:14px}
+footer.site a{display:inline-block;margin-right:14px;padding:10px 0}
 @media (max-width:600px){
  .hero{padding-top:28px}
  .hero h1{font-size:1.65rem}
@@ -41,7 +41,7 @@ footer.site a{margin-right:14px}
 .lead-form .full{grid-column:1 / -1}
 .lead-form label{display:block;font-weight:600;font-size:.95rem;margin-bottom:4px}
 .lead-form .hint{font-weight:400;color:var(--muted);font-size:.88rem}
-.lead-form input,.lead-form select,.lead-form textarea{width:100%;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #c9c5b8;border-radius:8px;background:#fff;color:var(--ink)}
+.lead-form input,.lead-form select,.lead-form textarea{width:100%;font:inherit;font-size:1rem;padding:10px 12px;border:1px solid #8a8577;border-radius:8px;background:#fff;color:var(--ink)}
 .lead-form input:focus,.lead-form select:focus,.lead-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
 .lead-form .check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
 .lead-form .check input{width:auto;margin-top:6px}
