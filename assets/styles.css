@@ -718,3 +718,92 @@ footer.site a:hover { color: var(--yellow); }
     margin-bottom: 2px;
   }
 }
+
+/* Home 2-column placement: left column holds hero-copy + who-runs; right column holds quote form.
+   On <= 920px single column, DOM order puts who-runs directly after the form. */
+.home-top .hero-copy {
+  grid-column: 1;
+  grid-row: 1;
+}
+.home-top #quote {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+.home-top .who-runs {
+  grid-column: 1;
+  grid-row: 2;
+  margin-top: 0;
+  padding-top: 4px;
+}
+.who-runs h2 {
+  font-size: 1.45rem;
+  margin-bottom: 12px;
+}
+
+/* Native <details> for optional lift details inside quote form */
+details.lift-details {
+  grid-column: 1 / -1;
+  border: 1px solid var(--ink);
+  background: #ffffff;
+  margin: 4px 0;
+}
+details.lift-details summary {
+  cursor: pointer;
+  padding: 11px 14px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+  background: #eef0f2;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+details.lift-details summary::-webkit-details-marker { display: none; }
+details.lift-details summary::after {
+  content: "+";
+  font-family: var(--font-body);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1;
+}
+details.lift-details[open] summary {
+  border-bottom: 1px solid var(--ink);
+  background: var(--yellow);
+}
+details.lift-details[open] summary::after {
+  content: "-";
+}
+.details-body {
+  padding: 14px;
+}
+.details-note {
+  margin: 0 0 12px;
+  font-size: 0.83rem;
+  color: var(--ink-soft);
+}
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 14px;
+  align-items: end;
+}
+.details-grid .full { grid-column: 1 / -1; }
+
+@media (max-width: 920px) {
+  .home-top .hero-copy,
+  .home-top #quote,
+  .home-top .who-runs {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+@media (max-width: 640px) {
+  .details-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

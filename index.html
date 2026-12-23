@@ -28,7 +28,11 @@
    "name": "Gallup Crane Rental",
    "url": "https://gallupcranerental.com/",
    "description": "Gallup Crane Rental is an independent referral site. It is not a crane operator and is not affiliated with any crane company.",
-   "logo": "https://gallupcranerental.com/favicon.svg"
+   "logo": "https://gallupcranerental.com/favicon.svg",
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "CCE Partners LLC"
+   }
   },
   {
    "@type": "WebSite",
@@ -173,30 +177,42 @@
     <div class="full"><label for="q-location">Job address or nearest cross streets <span class="req">*</span></label><input id="q-location" type="text" name="job_location" placeholder="Address, town, or cross streets" required></div>
     <div class="full"><label for="q-dates">Dates needed</label><input id="q-dates" type="text" name="dates_needed" placeholder="For example, Jan 12 or flexible"></div>
 
-    <div class="form-group-divider">Optional lift details</div>
-    <p class="form-group-note">Skip any field you do not know. Writing "not sure" is fine.</p>
+    <details class="lift-details">
+     <summary>Add lift details (optional)</summary>
+     <div class="details-body">
+      <p class="details-note">Skip any field you do not know. Writing "not sure" is fine.</p>
+      <div class="details-grid">
+       <div><label for="q-size">Load size (L x W x H)</label><input id="q-size" type="text" name="load_size" placeholder="For example, 8 ft x 5 ft x 4 ft"></div>
+       <div><label for="q-pickset">Pick point and set point</label><input id="q-pickset" type="text" name="pick_and_set" placeholder="For example, flatbed to roof curb"></div>
 
-    <div><label for="q-size">Load size (L x W x H)</label><input id="q-size" type="text" name="load_size" placeholder="For example, 8 ft x 5 ft x 4 ft"></div>
-    <div><label for="q-pickset">Pick point and set point</label><input id="q-pickset" type="text" name="pick_and_set" placeholder="For example, flatbed to roof curb"></div>
+       <div><label for="q-height">Lift height</label><input id="q-height" type="text" name="lift_height" placeholder="For example, 25 ft roof"></div>
+       <div><label for="q-radius">Working radius<span class="hint">Horizontal distance from the center of the crane to the center of the load.</span></label><input id="q-radius" type="text" name="lift_radius" placeholder="For example, 60 ft or not sure"></div>
 
-    <div><label for="q-height">Lift height</label><input id="q-height" type="text" name="lift_height" placeholder="For example, 25 ft roof"></div>
-    <div><label for="q-radius">Working radius<span class="hint">Horizontal distance from the center of the crane to the center of the load.</span></label><input id="q-radius" type="text" name="lift_radius" placeholder="For example, 60 ft or not sure"></div>
+       <div><label for="q-setup">Where could a crane set up?</label><input id="q-setup" type="text" name="setup_spot" placeholder="Parking lot, alley, street, open yard"></div>
+       <div><label for="q-ground">Ground at the setup spot</label>
+        <select id="q-ground" name="ground_condition"><option value="Not sure">Not sure</option><option value="Paved">Paved</option><option value="Gravel">Gravel</option><option value="Dirt">Dirt</option></select></div>
 
-    <div><label for="q-setup">Where could a crane set up?</label><input id="q-setup" type="text" name="setup_spot" placeholder="Parking lot, alley, street, open yard"></div>
-    <div><label for="q-ground">Ground at the setup spot</label>
-     <select id="q-ground" name="ground_condition"><option value="Not sure">Not sure</option><option value="Paved">Paved</option><option value="Gravel">Gravel</option><option value="Dirt">Dirt</option></select></div>
+       <div><label for="q-power">Power lines near the lift?</label>
+        <select id="q-power" name="power_lines"><option value="Not sure">Not sure</option><option value="Yes">Yes</option><option value="No">No</option></select></div>
+       <div><label for="q-duration">How long is a crane needed?</label><input id="q-duration" type="text" name="duration" placeholder="For example, 2 hours or full day"></div>
 
-    <div><label for="q-power">Power lines near the lift?</label>
-     <select id="q-power" name="power_lines"><option value="Not sure">Not sure</option><option value="Yes">Yes</option><option value="No">No</option></select></div>
-    <div><label for="q-duration">How long is a crane needed?</label><input id="q-duration" type="text" name="duration" placeholder="For example, 2 hours or full day"></div>
-
-    <div class="full"><label for="q-notes">Other details <span class="hint">Gate width, slopes, road closure permit needs, or whether you want an operated crane.</span></label><textarea id="q-notes" name="other_details" rows="2"></textarea></div>
+       <div class="full"><label for="q-notes">Other details <span class="hint">Gate width, slopes, road closure permit needs, or whether you want an operated crane.</span></label><textarea id="q-notes" name="other_details" rows="2"></textarea></div>
+      </div>
+     </div>
+    </details>
 
     <div class="form-status-box"><strong>Before you send:</strong> We are still arranging a crane company for this area. If we find one that may fit your job, we will ask you before sharing your details.</div>
 
     <div class="full"><label class="check"><input type="checkbox" name="consent_share" value="Yes" required><span>I agree that Gallup Crane Rental may contact me about this request. I understand that you will ask me before sharing my details with a crane company, and that you share them only if I agree.</span></label></div>
     <div class="full"><button class="btn" type="submit">Send quote request</button></div>
    </form>
+  </section>
+
+  <section id="who-runs" class="who-runs" aria-labelledby="who-h">
+   <h2 id="who-h">Who runs this site</h2>
+   <p>CCE Partners LLC, an Illinois company, runs this site. It is not a crane company, it does not own cranes, and it is not based in Gallup.</p>
+   <p>When you send a request, we read it. No crane company is signed up yet. If we find one that may fit your job, we will ask you before sharing your details. If we do not find one, no crane company gets your details.</p>
+   <p>Questions or removal requests: <a href="mailto:contact@gallupcranerental.com">contact@gallupcranerental.com</a>.</p>
   </section>
  </div>
 
@@ -305,7 +321,7 @@
 
 <footer class="site">
  <div class="wrap">
-  <p>Gallup Crane Rental is an independent referral site. It is not a crane operator and is not affiliated with any crane company.</p>
+  <p>Gallup Crane Rental is an independent referral site run by CCE Partners LLC, an Illinois company. It is not a crane operator and is not affiliated with any crane company. Contact: <a href="mailto:contact@gallupcranerental.com">contact@gallupcranerental.com</a></p>
   <p>Lift guides: <a href="hvac-rooftop-crane-lift-gallup-nm.html">HVAC rooftop lifts</a><a href="boom-truck-rental-gallup-nm.html">Boom truck rental</a><a href="heavy-machinery-rigging-gallup-nm.html">Heavy machinery rigging</a><a href="crane-service-grants-nm-i-40.html">Grants, NM and I-40</a></p>
   <p><a href="index.html">Home</a><a href="index.html#quote">Request a quote</a><a href="for-crane-companies.html">For crane companies</a><a href="privacy.html">Privacy</a></p>
  </div>
